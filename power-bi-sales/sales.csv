@@ -1,0 +1,73 @@
+date,city,product,units,price,cost
+2026-01-11,Bengaluru,Mouse,3,600,350
+2026-01-13,Bengaluru,Keyboard,11,1200,800
+2026-01-02,Bengaluru,Webcam,2,2200,1900
+2026-01-27,Bengaluru,USB hub,9,900,420
+2026-01-04,Chennai,Mouse,6,600,350
+2026-01-19,Chennai,Keyboard,1,1200,800
+2026-01-17,Chennai,Webcam,4,2200,1900
+2026-01-02,Chennai,USB hub,2,900,420
+2026-01-14,Nellore,Mouse,7,600,350
+2026-01-03,Nellore,Keyboard,4,1200,800
+2026-01-03,Nellore,Webcam,9,2200,1900
+2026-01-14,Nellore,USB hub,1,900,420
+2026-02-27,Bengaluru,Mouse,10,600,350
+2026-02-04,Bengaluru,Keyboard,4,1200,800
+2026-02-21,Bengaluru,Webcam,11,2200,1900
+2026-02-19,Bengaluru,USB hub,1,900,420
+2026-02-19,Chennai,Mouse,10,600,350
+2026-02-13,Chennai,Keyboard,1,1200,800
+2026-02-08,Chennai,Webcam,1,2200,1900
+2026-02-18,Chennai,USB hub,14,900,420
+2026-02-05,Nellore,Mouse,5,600,350
+2026-02-14,Nellore,Keyboard,3,1200,800
+2026-02-18,Nellore,Webcam,2,2200,1900
+2026-02-19,Nellore,USB hub,5,900,420
+2026-03-18,Bengaluru,Mouse,14,600,350
+2026-03-22,Bengaluru,Keyboard,3,1200,800
+2026-03-04,Bengaluru,Webcam,10,2200,1900
+2026-03-19,Bengaluru,USB hub,11,900,420
+2026-03-07,Chennai,Mouse,6,600,350
+2026-03-04,Chennai,Keyboard,9,1200,800
+2026-03-23,Chennai,Webcam,2,2200,1900
+2026-03-19,Chennai,USB hub,1,900,420
+2026-03-20,Nellore,Mouse,4,600,350
+2026-03-16,Nellore,Keyboard,11,1200,800
+2026-03-18,Nellore,Webcam,7,2200,1900
+2026-03-25,Nellore,USB hub,6,900,420
+2026-04-15,Bengaluru,Mouse,10,600,350
+2026-04-15,Bengaluru,Keyboard,6,1200,800
+2026-04-10,Bengaluru,Webcam,4,2200,1900
+2026-04-26,Bengaluru,USB hub,3,900,420
+2026-04-23,Chennai,Mouse,13,600,350
+2026-04-08,Chennai,Keyboard,2,1200,800
+2026-04-19,Chennai,Webcam,5,2200,1900
+2026-04-17,Chennai,USB hub,8,900,420
+2026-04-11,Nellore,Mouse,12,600,350
+2026-04-15,Nellore,Keyboard,5,1200,800
+2026-04-20,Nellore,Webcam,2,2200,1900
+2026-04-04,Nellore,USB hub,9,900,420
+2026-05-14,Bengaluru,Mouse,3,600,350
+2026-05-25,Bengaluru,Keyboard,6,1200,800
+2026-05-05,Bengaluru,Webcam,15,2200,1900
+2026-05-16,Bengaluru,USB hub,7,900,420
+2026-05-02,Chennai,Mouse,11,600,350
+2026-05-03,Chennai,Keyboard,13,1200,800
+2026-05-18,Chennai,Webcam,10,2200,1900
+2026-05-26,Chennai,USB hub,15,900,420
+2026-05-27,Nellore,Mouse,6,600,350
+2026-05-11,Nellore,Keyboard,12,1200,800
+2026-05-12,Nellore,Webcam,10,2200,1900
+2026-05-16,Nellore,USB hub,10,900,420
+2026-06-26,Bengaluru,Mouse,8,600,350
+2026-06-03,Bengaluru,Keyboard,14,1200,800
+2026-06-03,Bengaluru,Webcam,5,2200,1900
+2026-06-16,Bengaluru,USB hub,12,900,420
+2026-06-22,Chennai,Mouse,2,600,350
+2026-06-02,Chennai,Keyboard,12,1200,800
+2026-06-23,Chennai,Webcam,5,2200,1900
+2026-06-21,Chennai,USB hub,10,900,420
+2026-06-22,Nellore,Mouse,14,600,350
+2026-06-15,Nellore,Keyboard,5,1200,800
+2026-06-23,Nellore,Webcam,7,2200,1900
+2026-06-22,Nellore,USB hub,6,900,420

@@ -1,0 +1,88 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Sales",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product",
+            "dataType": "string",
+            "sourceColumn": "Product",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "int64",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Price",
+            "dataType": "int64",
+            "sourceColumn": "Price",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cost",
+            "dataType": "int64",
+            "sourceColumn": "Cost",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Revenue",
+            "expression": "SUMX(Sales, Sales[Quantity] * Sales[Price])",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Gross Profit",
+            "expression": "SUMX(Sales, Sales[Quantity] * (Sales[Price] - Sales[Cost]))",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Margin",
+            "expression": "DIVIDE([Gross Profit], [Revenue])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Units Sold",
+            "expression": "SUM(Sales[Quantity])",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sales",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Month=text, City=text, Product=text, Quantity=Int64.Type, Price=Int64.Type, Cost=Int64.Type], {",
+                "        {\"2026-01\", \"Bengaluru\", \"Mouse\", 3, 600, 350},\n        {\"2026-01\", \"Bengaluru\", \"Keyboard\", 11, 1200, 800},\n        {\"2026-01\", \"Bengaluru\", \"Webcam\", 2, 2200, 1900},\n        {\"2026-01\", \"Bengaluru\", \"USB hub\", 9, 900, 420},\n        {\"2026-01\", \"Chennai\", \"Mouse\", 6, 600, 350},\n        {\"2026-01\", \"Chennai\", \"Keyboard\", 1, 1200, 800},\n        {\"2026-01\", \"Chennai\", \"Webcam\", 4, 2200, 1900},\n        {\"2026-01\", \"Chennai\", \"USB hub\", 2, 900, 420},\n        {\"2026-01\", \"Nellore\", \"Mouse\", 7, 600, 350},\n        {\"2026-01\", \"Nellore\", \"Keyboard\", 4, 1200, 800},\n        {\"2026-01\", \"Nellore\", \"Webcam\", 9, 2200, 1900},\n        {\"2026-01\", \"Nellore\", \"USB hub\", 1, 900, 420},\n        {\"2026-02\", \"Bengaluru\", \"Mouse\", 10, 600, 350},\n        {\"2026-02\", \"Bengaluru\", \"Keyboard\", 4, 1200, 800},\n        {\"2026-02\", \"Bengaluru\", \"Webcam\", 11, 2200, 1900},\n        {\"2026-02\", \"Bengaluru\", \"USB hub\", 1, 900, 420},\n        {\"2026-02\", \"Chennai\", \"Mouse\", 10, 600, 350},\n        {\"2026-02\", \"Chennai\", \"Keyboard\", 1, 1200, 800},\n        {\"2026-02\", \"Chennai\", \"Webcam\", 1, 2200, 1900},\n        {\"2026-02\", \"Chennai\", \"USB hub\", 14, 900, 420},\n        {\"2026-02\", \"Nellore\", \"Mouse\", 5, 600, 350},\n        {\"2026-02\", \"Nellore\", \"Keyboard\", 3, 1200, 800},\n        {\"2026-02\", \"Nellore\", \"Webcam\", 2, 2200, 1900},\n        {\"2026-02\", \"Nellore\", \"USB hub\", 5, 900, 420},\n        {\"2026-03\", \"Bengaluru\", \"Mouse\", 14, 600, 350},\n        {\"2026-03\", \"Bengaluru\", \"Keyboard\", 3, 1200, 800},\n        {\"2026-03\", \"Bengaluru\", \"Webcam\", 10, 2200, 1900},\n        {\"2026-03\", \"Bengaluru\", \"USB hub\", 11, 900, 420},\n        {\"2026-03\", \"Chennai\", \"Mouse\", 6, 600, 350},\n        {\"2026-03\", \"Chennai\", \"Keyboard\", 9, 1200, 800},\n        {\"2026-03\", \"Chennai\", \"Webcam\", 2, 2200, 1900},\n        {\"2026-03\", \"Chennai\", \"USB hub\", 1, 900, 420},\n        {\"2026-03\", \"Nellore\", \"Mouse\", 4, 600, 350},\n        {\"2026-03\", \"Nellore\", \"Keyboard\", 11, 1200, 800},\n        {\"2026-03\", \"Nellore\", \"Webcam\", 7, 2200, 1900},\n        {\"2026-03\", \"Nellore\", \"USB hub\", 6, 900, 420},\n        {\"2026-04\", \"Bengaluru\", \"Mouse\", 10, 600, 350},\n        {\"2026-04\", \"Bengaluru\", \"Keyboard\", 6, 1200, 800},\n        {\"2026-04\", \"Bengaluru\", \"Webcam\", 4, 2200, 1900},\n        {\"2026-04\", \"Bengaluru\", \"USB hub\", 3, 900, 420},\n        {\"2026-04\", \"Chennai\", \"Mouse\", 13, 600, 350},\n        {\"2026-04\", \"Chennai\", \"Keyboard\", 2, 1200, 800},\n        {\"2026-04\", \"Chennai\", \"Webcam\", 5, 2200, 1900},\n        {\"2026-04\", \"Chennai\", \"USB hub\", 8, 900, 420},\n        {\"2026-04\", \"Nellore\", \"Mouse\", 12, 600, 350},\n        {\"2026-04\", \"Nellore\", \"Keyboard\", 5, 1200, 800},\n        {\"2026-04\", \"Nellore\", \"Webcam\", 2, 2200, 1900},\n        {\"2026-04\", \"Nellore\", \"USB hub\", 9, 900, 420},\n        {\"2026-05\", \"Bengaluru\", \"Mouse\", 3, 600, 350},\n        {\"2026-05\", \"Bengaluru\", \"Keyboard\", 6, 1200, 800},\n        {\"2026-05\", \"Bengaluru\", \"Webcam\", 15, 2200, 1900},\n        {\"2026-05\", \"Bengaluru\", \"USB hub\", 7, 900, 420},\n        {\"2026-05\", \"Chennai\", \"Mouse\", 11, 600, 350},\n        {\"2026-05\", \"Chennai\", \"Keyboard\", 13, 1200, 800},\n        {\"2026-05\", \"Chennai\", \"Webcam\", 10, 2200, 1900},\n        {\"2026-05\", \"Chennai\", \"USB hub\", 15, 900, 420},\n        {\"2026-05\", \"Nellore\", \"Mouse\", 6, 600, 350},\n        {\"2026-05\", \"Nellore\", \"Keyboard\", 12, 1200, 800},\n        {\"2026-05\", \"Nellore\", \"Webcam\", 10, 2200, 1900},\n        {\"2026-05\", \"Nellore\", \"USB hub\", 10, 900, 420},\n        {\"2026-06\", \"Bengaluru\", \"Mouse\", 8, 600, 350},\n        {\"2026-06\", \"Bengaluru\", \"Keyboard\", 14, 1200, 800},\n        {\"2026-06\", \"Bengaluru\", \"Webcam\", 5, 2200, 1900},\n        {\"2026-06\", \"Bengaluru\", \"USB hub\", 12, 900, 420},\n        {\"2026-06\", \"Chennai\", \"Mouse\", 2, 600, 350},\n        {\"2026-06\", \"Chennai\", \"Keyboard\", 12, 1200, 800},\n        {\"2026-06\", \"Chennai\", \"Webcam\", 5, 2200, 1900},\n        {\"2026-06\", \"Chennai\", \"USB hub\", 10, 900, 420},\n        {\"2026-06\", \"Nellore\", \"Mouse\", 14, 600, 350},\n        {\"2026-06\", \"Nellore\", \"Keyboard\", 5, 1200, 800},\n        {\"2026-06\", \"Nellore\", \"Webcam\", 7, 2200, 1900},\n        {\"2026-06\", \"Nellore\", \"USB hub\", 6, 900, 420}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
