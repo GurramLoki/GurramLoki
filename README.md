@@ -1,0 +1,10 @@
+# Hi, I'm Lokesh Gurram
+
+I'm a Computer Science and Engineering graduate interested in Python, SQL and data analysis.
+
+## Projects
+
+| # | Project | Tools | What it does |
+| --- | --- | --- | --- |
+| 1 | [Sales Lens](https://github.com/GurramLoki/python-sales-data-analysis) | Python, CSV | Compares revenue and gross profit in an interactive dashboard. |
+| 2 | [Student Management System](https://github.com/GurramLoki/GurramLoki/tree/main/student-management-mysql) | MySQL | Checks pass and fail results, compares department averages and demonstrates how to undo edits. |
